@@ -118,6 +118,8 @@ section.deep .btn-ghost:hover{ background: rgba(255,255,255,0.08); }
   border-bottom: 1px solid var(--neutral-300);
 }
 .site-header .wrap{
+  max-width: max(var(--wrap), 66em);
+  column-gap: 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -179,7 +181,7 @@ section.deep .btn-ghost:hover{ background: rgba(255,255,255,0.08); }
   margin: 5px 0;
 }
 
-@media (max-width: 1160px){
+@media (max-width: 72.5em){
   .nav-toggle{ display: block; }
   .main-nav{
     position: absolute;
