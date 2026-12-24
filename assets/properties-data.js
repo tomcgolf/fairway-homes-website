@@ -59,36 +59,23 @@
 const FAIRWAY_PROPERTIES = [
   {
     id: "mount-holly-nc-1",
-    status: "available",
+    status: "sold",
     city: "Mount Holly",
     state: "NC",
-    priceDisplay: "$224,900",
-    bedrooms: 3,
-    bathrooms: 1,
-    squareFeet: 1560,
-    propertyType: "Single-Family Home",
-    shortDescription: "A spacious Mount Holly home with flexible living space, a large eat-in kitchen and convenient access to I-85, I-485 and Charlotte Douglas International Airport.",
-    keyFeatures: [
-      "Large eat-in kitchen",
-      "Main-level laundry",
-      "Covered carport",
-      "Fully fenced yard",
-      "Detached storage/studio building",
-      "Third bedroom with a separate exterior entrance",
-      "New carpet in the living room and third bedroom"
-    ],
-    purchaseTermsSummary: "Owner financing may be available. Down payment, monthly payment and other terms depend on buyer qualification and the final agreement.",
+    priceDisplay: "",
+    bedrooms: "",
+    bathrooms: "",
+    squareFeet: "",
+    propertyType: "",
+    shortDescription: "",
+    keyFeatures: [],
+    purchaseTermsSummary: "",
     mainImage: "assets/photos/mount-holly/exterior.jpg",
-    galleryImages: [
-      "assets/photos/mount-holly/exterior.jpg",
-      "assets/photos/mount-holly/living-1.jpg",
-      "assets/photos/mount-holly/living-2.jpg",
-      "assets/photos/mount-holly/room-1.jpg",
-      "assets/photos/mount-holly/room-2.jpg"
-    ],
-    featured: true,
+    galleryImages: [],
+    closedYear: "",
+    featured: false,
     displayOrder: 1,
-    lastUpdated: "2026-09-07"
+    lastUpdated: "2026-12-24"
   },
   {
     id: "gastonia-nc-1",
