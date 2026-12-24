@@ -139,7 +139,7 @@
       if (eyebrowEl) eyebrowEl.textContent = 'Available Homes';
     } else {
       var badge = fwStatusBadge(p.status);
-      document.title = p.city + ', ' + p.state + ' — Fairway Homes';
+      document.title = p.city + ', ' + p.state + ' | Fairway Homes';
 
       var eb = document.getElementById('prop-status-eyebrow');
       if (eb) eb.textContent = badge.label;
