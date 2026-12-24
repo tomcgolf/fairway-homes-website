@@ -58,26 +58,6 @@
 
 const FAIRWAY_PROPERTIES = [
   {
-    id: "mount-holly-nc-1",
-    status: "sold",
-    city: "Mount Holly",
-    state: "NC",
-    priceDisplay: "",
-    bedrooms: "",
-    bathrooms: "",
-    squareFeet: "",
-    propertyType: "",
-    shortDescription: "",
-    keyFeatures: [],
-    purchaseTermsSummary: "",
-    mainImage: "assets/photos/mount-holly/exterior.jpg",
-    galleryImages: [],
-    closedYear: "",
-    featured: false,
-    displayOrder: 1,
-    lastUpdated: "2026-12-24"
-  },
-  {
     id: "gastonia-nc-1",
     status: "coming-soon",
     city: "Gastonia",
