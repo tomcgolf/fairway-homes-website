@@ -96,25 +96,6 @@ const FAIRWAY_PROPERTIES = [
     lastUpdated: "2026-12-27"
   },
   {
-    id: "lancaster-sc-1",
-    status: "coming-soon",
-    city: "Lancaster",
-    state: "SC",
-    priceDisplay: "",
-    bedrooms: "",
-    bathrooms: "",
-    squareFeet: "",
-    propertyType: "",
-    shortDescription: "",
-    keyFeatures: [],
-    purchaseTermsSummary: "",
-    mainImage: "",
-    galleryImages: [],
-    featured: true,
-    displayOrder: 3,
-    lastUpdated: "2026-09-04"
-  },
-  {
     id: "kannapolis-nc-1",
     status: "sold",
     city: "Kannapolis",
